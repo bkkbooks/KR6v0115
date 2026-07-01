@@ -1,0 +1,81 @@
+canonical_identifier: bkk:krp/KR6v0115/v1
+canonical_location: https://kanripo.org/bkk/KR6v0115/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 明初的兩部南藏
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW10/ZW10n0088.xml
+    old_id: ZW10n0088
+  edition:
+    short: bkk
+editions:
+- short: 藏外
+  label: 藏外
+  source_xml_id: wit.orig
+- short: ZW
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0115_000.yaml, hash: 'sha256:14759cabff71e3ed8d3fbff2c0ff25203379dffcb8d211b3c72ec884ec0817b7'}
+  - {seq: 1, filename: KR6v0115_001.yaml, hash: 'sha256:424a183c23d1d773fd0602217376a3adaf7ddbdbc232df68d85def2c0f8d308c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0115_001.markers.yaml, hash: 'sha256:c16dfbfef1025eee5598a1fe25d0aba55e6ecd41ccddefbc93a2035e2d1c7a1d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0115_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 6018
+  label: '明初的兩部南藏
+
+    ——再論從《洪武南藏》到《永樂南藏》'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0115_ZW_001-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 前言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0115_ZW_001-mulu-2
+    span:
+    - body
+    - 814
+    - 814
+  label: 一、《洪武南藏》的結構與續藏刊刻的經過
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0115_ZW_001-mulu-3
+    span:
+    - body
+    - 3190
+    - 3190
+  label: 二、《洪武南藏》燒毀考
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0115_ZW_001-mulu-4
+    span:
+    - body
+    - 5607
+    - 5607
+  label: 結論
+  type: mulu
+  level: 1
+hash: sha256:6d8d8da077a72df78b1121059032d50d47580fc5c9affae117d60b8e446fbf00
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

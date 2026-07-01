@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0115/zw/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 明初的兩部南藏
+  edition:
+    short: zw
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW10/ZW10n0088.xml
+    old_id: ZW10n0088
+hash: sha256:14759cabff71e3ed8d3fbff2c0ff25203379dffcb8d211b3c72ec884ec0817b7
