@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0115/v1
 canonical_location: https://kanripo.org/bkk/KR6v0115/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 明初的兩部南藏
   source:
@@ -19,10 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0115_000.yaml, hash: 'sha256:14759cabff71e3ed8d3fbff2c0ff25203379dffcb8d211b3c72ec884ec0817b7'}
-  - {seq: 1, filename: KR6v0115_001.yaml, hash: 'sha256:5be0d0c5efd2f25e6f38dccbe91641bd96d5fb2cddac35a8e7562288f0e18457'}
+  - {seq: 1, filename: KR6v0115_001.yaml, hash: 'sha256:2982150e2f46fd1eab511c9c32cb37d7a09da3778401a5c64a8eacc8f47b8c06'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0115_000.markers.yaml, hash: 'sha256:a9540aea5c26b0ae52da3a7099427f96071232324f0e602c694740ef532b90fa'}
-  - {seq: 1, role: markers, filename: assets/KR6v0115_001.markers.yaml, hash: 'sha256:9e040d986acd3759c482dbc369f37cda50fdab3097aaea66ed26d001e67f419b'}
+  - {seq: 1, role: markers, filename: assets/KR6v0115_001.markers.yaml, hash: 'sha256:35bdc39c9e936f2d79aa443c9b247f141d93db205444912d946e16f2a2ae06dd'}
 table_of_contents:
 - ref:
     seq: 1
@@ -76,4 +76,7 @@ table_of_contents:
   label: 結論
   type: mulu
   level: 1
-hash: sha256:e6d631350501897f47cb3bba20137b860e3f50dcf84782b7dafb89cc02f8e0da
+hash: sha256:4db49aa96a5579ac1bd49e1a8ed8e8384dd141557754df90f82d9bb95949f1fe
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
